@@ -1,0 +1,55 @@
+# CSS
+
+CSS stands for Cascading Style Sheet. 
+
+## What CSS is for
+
+ You may have noticed that your HTML page is pretty bland. There aren't any colors and every Element seems to go under the previous one. This is because HTMl is the **Structural** form of a website. CSS, on the other hand, is part of the **presentation** of website. In other words, is layered on top of HTML to modify the way it looks. If you want to change the color of text, modify somethings position, add a background image, or add a border around an item. CSS is what you will need.
+CSS add style to a webpage.
+
+##CSS Syntax and Terminology   
+
+![CSS syntax](http://www.w3schools.com/css/selector.gif)
+
+The **selector** points to the HTML element you want to style.
+That means that if you want to change all the color of the text found within the <h1> tags, in CSS you would write this:
+
+The **Property**, the second part of a CSS rule is a { block } with zero or more properties. Each property controls some presentation aspect of that element and its children, such as font-family or color.
+
+
+`h1{ 
+    color: blue;
+}`
+
+In the example above. h1 is the Selector ( The HTML tag you want to modify) and the Color is the property( what aspect of the selector you want to change). blue is the value you are giving to the color property. Keep in mind that you can do much more than just change the color of a tag. Also all other changes that you want to make to the selector must be done within the same code block. That is, if you wanted to change the position of text, the backround-color, and add a border to the h1 then you would make add a few lines to the code above. It would in turn look like: 
+
+`h1{ 
+    color: blue;
+    left: 50px; 
+    border: border: 5px solid red;
+    background-color: green;
+
+}
+
+`
+ 
+## More examples
+
+### Changing background color
+
+If you wanted you wanted to change the background color of the entire webpage, you modify the <body> tag by writing:
+
+` body{ background-color: blue;}`
+
+## Changing background-image
+
+If you want to add a background image to the entire website, you write;
+
+`body{ background-image:url('The link to the image');}`
+
+
+## Resources
+For a much more extensive guide and list of things you can do with CSS check out 
+
+[W3schools CSS page](http://www.w3schools.com/css/default.asp)
+
