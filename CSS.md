@@ -20,9 +20,9 @@ That means that if you want to change all the color of the text found within the
 
 The **Property**, the second part of a CSS rule is a { block } with zero or more properties. Each property controls some presentation aspect of that element and its children, such as font-family or color.
 
-In the example above. h1 is the Selector ( The HTML tag you want to modify) and the Color is the property( what aspect of the selector you want to change). blue is the value you are giving to the color property. Keep in mind that you can do much more than just change the color of a tag. Also all other changes that you want to make to the selector must be done within the same code block. That is, if you wanted to change the position of text, the backround-color, and add a border to the h1 then you would make add a few lines to the code above. It would in turn look like,
+In the example above. h1 is the Selector ( The HTML tag you want to modify) and the Color is the property( what aspect of the selector you want to change). blue is the value you are giving to the color property. Keep in mind that you can do much more than just change the color of a tag. Also all other changes that you want to make to the selector must be done within the same code block. That is, if you wanted to change the position of text, the backround-color, and add a border to the h1 then you would make add a few lines to the code above. It would in turn look like:
 
-` h1{ color: blue;
+`h1{ color: blue;
 
     left: 50px; 
 
