@@ -9,5 +9,5 @@ Every Tuesday And Thursday from 4:00 to 6:00pm
 
 ##Schedule
 Week 2: 
-* Create your own adventure game!
+* [Create your own adventure game!](https://github.com/PluresHiemes/MissionBit_Leadership/wiki/Adventure-Game)
 
