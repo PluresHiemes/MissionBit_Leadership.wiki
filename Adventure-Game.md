@@ -23,3 +23,4 @@ The goal of this project is to get you use all that you have learned about HTML 
 If you are having trouble remembering HTML or CSS, check out these sites.
 
 * [HTML](https://github.com/MissionBit/f16-mw-mission/wiki/HTML)
+* [CSS](https://github.com/MissionBit/f16-mw-mission/wiki/CSS)
