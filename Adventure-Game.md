@@ -11,6 +11,21 @@ Make up a story. Where and when is it set? What options do you want the player t
 
 The goal of this project is to get you use all that you have learned about HTML and CSS and make a simple web-based game. 
 
+Use this HTML skeleton to make things a bit faster: 
+
+    <!DOCTYPE html>
+        <html> 
+            <head>
+       
+            </head>
+  
+            <body>
+        
+            </body>
+
+       </html>
+
+
 
 
 ##  Requirements
