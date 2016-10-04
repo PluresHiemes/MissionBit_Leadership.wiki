@@ -7,6 +7,15 @@ CSS stands for Cascading Style Sheet.
  You may have noticed that your HTML page is pretty bland. There aren't any colors and every Element seems to go under the previous one. This is because HTMl is the **Structural** form of a website. CSS, on the other hand, is part of the **presentation** of website. In other words, is layered on top of HTML to modify the way it looks. If you want to change the color of text, modify somethings position, add a background image, or add a border around an item. CSS is what you will need.
 CSS add style to a webpage.
 
+## How to create a CSS file. 
+
+To create a CSS file. just create a new file in brackets by going up to the **File** menu option and clicking on **new file**.
+
+on mac you can also use the shortcut **command + n**
+
+makes sure you save it as a .css file.
+
+
 ##CSS Syntax and Terminology   
 
 ![CSS syntax](http://www.w3schools.com/css/selector.gif)
@@ -22,14 +31,20 @@ The **Property**, the second part of a CSS rule is a { block } with zero or more
 
 In the example above. h1 is the Selector ( The HTML tag you want to modify) and the Color is the property( what aspect of the selector you want to change). blue is the value you are giving to the color property. Keep in mind that you can do much more than just change the color of a tag. Also all other changes that you want to make to the selector must be done within the same code block. That is, if you wanted to change the position of text, the backround-color, and add a border to the h1 then you would make add a few lines to the code above. It would in turn look like:
 
-`h1{ color: blue;
+    h1{ color: blue;
 
-    left: 50px; 
+        left: 50px; 
 
-    border: border: 5px solid red;
+        border: border: 5px solid red;
 
-    background-color: green;}`
+        background-color: green;}`
 
+## Linking to HTML.
+
+To link the a css page to HTML. write 
+    <link rel= "stylesheet" type= "text/css" href= "~filename~.css"> 
+
+note that ~filename is the name YOU have assigned to your file.
  
 ## More examples
 
