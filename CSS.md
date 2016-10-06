@@ -50,14 +50,29 @@ note that ~filename is the name YOU have assigned to your file.
 
 If you want to change the position of things inside your page, you will need to use the **position** property in CSS.
 
+
+
+for example if you want to change the positions of an img:
+
+    img{
+         position: relative;
+         top; 100px;
+         right: 100px;
+    }
+     
+This code will move and image  up by 100px and right by 100px.
+
 The Position property has 4 settings: Static, Relative, Absolute, and Fixed.
 
 **Static:** This is the default for every single page element. This means that elements will float as they normally would. 
 
 
+**Relative:** behaves the same as static unless you add some extra properties.Setting the **top, right, bottom, and left** properties of a relatively-positioned element will cause it to be adjusted away from its normal position. Other content will not be adjusted to fit into any gap left by the element.
+
+**Fixed**: element is positioned relative to the viewport (the screen itself), which means it always stays in the same place even if the page is scrolled. As with relative, the **top, right, bottom, and left** properties are used.
 
 
-
+**Absolute**: the trickiest position value. absolute behaves like fixed except relative to the nearest positioned ancestor instead of relative to the viewport. If an absolutely-positioned element has no positioned ancestors, it uses the document body, and still moves along with page scrolling.
 
  
 ## More examples
