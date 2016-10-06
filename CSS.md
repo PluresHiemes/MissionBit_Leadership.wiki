@@ -45,6 +45,20 @@ To link the a css page to HTML. write
     <link rel= "stylesheet" type= "text/css" href= "~filename~.css"> 
 
 note that ~filename is the name YOU have assigned to your file.
+
+## Moving things.
+
+If you want to change the position of things inside your page, you will need to use the **position** property in CSS.
+
+The Position property has 4 settings: Static, Relative, Absolute, and Fixed.
+
+**Static:** This is the default for every single page element. This means that elements will float as they normally would. 
+
+
+
+
+
+
  
 ## More examples
 
